@@ -63,9 +63,12 @@
                   {% if posn.salary %}
                   <b>Remuneration:</b> {{ posn.salary }}<br>
                   {% endif %}
-                  <b>Location:</b> {{ posn.location }}{% if posn.start_date %}<br>{% endif %}
+                  <b>Location:</b> {{ posn.location }}
+                  {% if posn.reporting_to %}
+                  <br><b>Reporting to:</b> {{ posn.reporting_to }}
+                  {% endif %}
                   {% if posn.start_date %}
-                  <b>Start date:</b> {{ posn.start_date }}
+                  <br><b>Start date:</b> {{ posn.start_date }}
                   {% endif %}
                 </p>
 
