@@ -116,6 +116,48 @@ positions:
   location: Africa (remote), Accra an advantage
   reporting_to: Director
   cta: https://forms.gle/mFRhkHa6X3HJ3JLc7
+- title: Developer
+  description: |
+    Laws.Africa is hiring a Developer to build and maintain the software behind our legal information platforms – the websites, editorial tools and content pipelines that publish legislation, case law and government gazettes from across Africa. Over 1 million visitors use our platforms every year, in support of the rule of law, business, government and human rights.
+
+    You will work in a small development team, with mentoring from senior developers, and ship code that people rely on to find the law.
+  responsibilities: |
+    * Develop and maintain features on our platforms, built mainly in Python and Django.
+    * Build and improve the pipelines that import, process and publish legal documents, including automated extraction and classification with editorial review.
+    * Build tools that help our editors check and publish content accurately and quickly.
+    * Write tests and documentation, and fix bugs.
+    * Support editorial and operations colleagues with technical issues.
+    * Contribute to our open-source code base.
+  way_of_working: |
+    * We are a small team that values ownership and clear accountability.
+    * We are a pan-African team working remotely out of East, West and Southern Africa.
+    * We favour predictable delivery and follow-through over last-minute effort.
+    * Accuracy matters: the content we publish is law, and people rely on it.
+  requirements: |
+    * 2–4 years' professional experience with Python and Django.
+    * Working knowledge of PostgreSQL, Git/GitHub, HTML, CSS and JavaScript.
+    * Experience building or consuming APIs.
+    * Attention to detail and a focus on quality.
+    * Clear written English.
+    * Able to work independently and within a small team, and to raise problems early with proposed solutions.
+  nice_to_have: |
+    * Experience with LLM APIs, document processing (PDF, OCR) or search is an advantage.
+    * Familiarity with legal or government content is helpful but not required.
+    * A degree in computer science or a related field is an advantage but not required.
+  application_intro: |
+    Applications **close at 17:00 SAST on Friday 8 January 2027**.
+
+    There are two parts to an application, and we will not consider an application that is missing either of them.
+  application: |
+    1. A cover letter, which you write in the form itself.
+    2. Your CV.
+  application_note: |
+    If you have code you can share, such as a GitHub profile or a project you built, the form has a place for the link. It is optional, but it helps us see how you work.
+
+    Submit your application through [this form](https://docs.google.com/forms/d/e/1FAIpQLSeMxcuujUej4vs4BuAS7fIHdHfTzZTc_dnnvakyHOvPm9nxvg/viewform). There is nothing to email. If you have questions about the role, email [jobs@laws.africa](mailto:jobs@laws.africa) and we will answer them.
+  type: Full-time
+  location: Remote (no location preference)
+  cta: https://docs.google.com/forms/d/e/1FAIpQLSeMxcuujUej4vs4BuAS7fIHdHfTzZTc_dnnvakyHOvPm9nxvg/viewform
 header_class: bg-lawsafrica-pale-red
 slug: jobs
 save_as: jobs/index.html
